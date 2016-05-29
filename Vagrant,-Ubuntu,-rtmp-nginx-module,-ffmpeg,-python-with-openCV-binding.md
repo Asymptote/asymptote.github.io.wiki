@@ -47,6 +47,7 @@ https://gist.github.com/Asymptote/dd8a31495fd610512e1f9a221fc392f4
 ## Installing OpenCV3.0 with Python 3.4+ binding
 
 For Installation instructions Follow: 
+https://gist.github.com/Asymptote/6d95396a1a45b55e3b63c3ee4d2b7c24
 
 ## Installing of rtmp-nginx-module
 
