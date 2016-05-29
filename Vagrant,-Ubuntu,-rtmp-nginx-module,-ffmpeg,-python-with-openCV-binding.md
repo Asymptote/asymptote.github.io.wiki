@@ -42,6 +42,7 @@ Follow: https://atlas.hashicorp.com/boxes/search
 ## Installing ffmpeg from source-code
 
 For Installation instructions: 
+https://gist.github.com/Asymptote/dd8a31495fd610512e1f9a221fc392f4
 
 ## Installing OpenCV3.0 with Python 3.4+ binding
 
