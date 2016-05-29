@@ -27,7 +27,7 @@ Follow: https://atlas.hashicorp.com/boxes/search
 
 `# Uncomment the access bridge port & a local IP access for the vagrant machine`
 
-`# Edit the file as following: ` https://gist.github.com/0xcodezero/db7224fea0afd1ce59d17747540a9776
+`# Edit the file as following: ` 
 
 
 ### Then You Could lunch up your machine 
@@ -41,11 +41,11 @@ Follow: https://atlas.hashicorp.com/boxes/search
 
 ## Installing ffmpeg from source-code
 
-For Installation instructions: https://gist.github.com/0xcodezero/ce44f3ace194b939198d0adb4f175bc9
+For Installation instructions: 
 
 ## Installing OpenCV3.0 with Python 3.4+ binding
 
-For Installation instructions Follow: https://gist.github.com/0xcodezero/05a28f9ddb35b4286910d64ec1cbccad
+For Installation instructions Follow: 
 
 ## Installing of rtmp-nginx-module
 
