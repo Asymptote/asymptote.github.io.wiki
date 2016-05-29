@@ -27,7 +27,7 @@ Follow: https://atlas.hashicorp.com/boxes/search
 
 `# Uncomment the access bridge port & a local IP access for the vagrant machine`
 
-`# Edit the file as following: ` 
+`# Edit the file as following: ` https://gist.github.com/Asymptote/cb65a08a9c0228caf5fdae868fb0631a
 
 
 ### Then You Could lunch up your machine 
